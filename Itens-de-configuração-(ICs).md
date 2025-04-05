@@ -27,11 +27,6 @@ A nomeclatura dos documentos devem seguir a seguinte estrutura:
 ## Regras para Controle de Mudanças e Versionamento dos ICs
 
 - **Controle de versão** será realizado através do Git, com uso de *tags* e *branches*.
-- Cada mudança relevante em um IC deve ser registrada com:
-  - Autor
-  - Data
-  - Justificativa da mudança
-  - Versão atualizada
 
 ### Regras:
 - Cada IC deve ter seu histórico mantido no Git.  
