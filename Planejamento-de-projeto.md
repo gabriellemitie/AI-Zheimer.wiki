@@ -43,6 +43,20 @@ UC-03 - Fazer Upload dos exames | 3 | 3 | 2 | 2 | 10
 UC-04 - Visualizar marcações nas imagens | 3 | 3 | 2 | 3 | 11
 UC-05 - Visualizar Resultados | 3 | 3 | 2 | 1 | 9
 UC-06 - Gerar laudo | 3 | 3 | 3 | 2 | 11  
+## Cálculo PUCs
+PA | 57 |  
+-- | -- | --
+PUC | 28,5 |  
+DA | 18 |  
+coeficiente de complexidade | 1 |  
+Produtividade média | 20 | horas/PUC 
+Jornada/dia | 8 | horas
+Valor hora | R$ 70 |  reais/hora
+Equipe | 3 |  
+esforço | 570 | horas
+prazo | 23,75 | 24 dias
+custo | R$ 39.900,00 | 
+
 
 ## Descrição  
 Caso de uso | Tipo de interação | Regras de negocio | Entidade | Tipos de manipulação
@@ -54,19 +68,7 @@ UC04 | Seria complexa pois o medico estaria interagindo com a interface | R1: O 
 UC05 | Seria complexa pois o medico estaria interagindo com a interface | R1: O médico deverá estar autenticado no sistema.  R2: O exame do paciente já deve ter sido processado pela rede neural. R3: O paciente deve estar cadastrado no sistema complexidade alta | As entidades envolvidas são exame e paciente portanto média | Visualização dos resultados do exame, complexidade baixa
 UC06 | Seria complexa pois o medico estaria interagindo com a interface | R1: O médico deverá estar autenticado no sistema.  R2: O exame do paciente já deve ter sido processado pela rede neural. R3: O paciente deve estar cadastrado no sistema complexidade alta | As entidades envolvidas são exame, paciente e relatório portanto complexa | Criação de um novo relatório, complexidade média
 
-## Cálculo PUCs
-PA | 57 |  
--- | -- | --
-PUC | 28,5 |  
-DA | 18 |  
-coeficiente de complexidade | 1 |  
-PUC | 20 |  
-Jornada/dia | 8 |  
-Valor hora | 70 |  
-Equipe | 3 |  
-esforço | 570 | horas
-prazo | 23,75 | 24 dias
-custo | R$ 39.900,00 | reais
+
 
 ## Identificação de riscos  
 ID | Descrição | Fonte | Probabilidade | Impacto | Importância
