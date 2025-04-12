@@ -44,6 +44,8 @@ UC-04 - Visualizar marcações nas imagens | 3 | 3 | 2 | 3 | 11
 UC-05 - Visualizar Resultados | 3 | 3 | 2 | 1 | 9
 UC-06 - Gerar laudo | 3 | 3 | 3 | 2 | 11  
 ## Cálculo PUCs
+Item | Valor | Unidade
+-- | -- | -- 
 PA | 57 |  
 PUC | 28,5 |  
 DA | 18 |  
