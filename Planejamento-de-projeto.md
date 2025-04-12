@@ -1,4 +1,4 @@
-##Backlog
+## Backlog
 Backlog: Histórias 
 Historia 1.1 
 Como médico, eu quero acessar a área de pacientes para cadastrar dados dos pacientes 
@@ -31,7 +31,7 @@ Como médico, eu quero acessar a área de pacientes para gerar o laudo
 - Então exibir laudo na tela e salvar no histórico do paciente
 
 
-##Histórias
+## Histórias
 ![image](https://github.com/user-attachments/assets/b85e8935-d3df-4025-bc91-9323dcd98a39)
 
 ## Classificação  
