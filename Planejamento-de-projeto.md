@@ -52,11 +52,11 @@ DA | 18 |  
 coeficiente de complexidade | 1 |  
 Produtividade média | 20 | horas/PUC 
 Jornada/dia | 8 | horas
-Valor hora | R$ 70 |  reais/hora
-Equipe | 3 |  
+Valor hora | 70 |  reais/hora
+Equipe | 3 | pessoas 
 esforço | 570 | horas
 prazo | 23,75 | 24 dias
-custo | R$ 39.900,00 | 
+custo | 39.900,00 | reais
 
 
 ## Descrição  
