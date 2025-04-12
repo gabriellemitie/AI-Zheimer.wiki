@@ -45,7 +45,6 @@ UC-05 - Visualizar Resultados | 3 | 3 | 2 | 1 | 9
 UC-06 - Gerar laudo | 3 | 3 | 3 | 2 | 11  
 ## Cálculo PUCs
 PA | 57 |  
--- | -- | --
 PUC | 28,5 |  
 DA | 18 |  
 coeficiente de complexidade | 1 |  
