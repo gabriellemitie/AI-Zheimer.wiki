@@ -55,7 +55,7 @@ Jornada/dia | 8 | horas
 Valor hora | 70 |  reais/hora
 Equipe | 3 | pessoas 
 esforço | 570 | horas
-prazo | 23,75 | 24 dias
+prazo | 24 | dias 
 custo | 39.900,00 | reais
 
 
