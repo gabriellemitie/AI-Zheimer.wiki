@@ -39,9 +39,9 @@ Caso de uso | Tipo de interação | Regras de negocio | Entidade | Tipos de mani
 -- | -- | -- | -- | -- | --
 UC-01 - Buscar paciente | 3 | 1 | 2 | 1 | 7
 UC-02 - Cadastrar paciente | 3 | 2 | 2 | 2 | 9
-UC-03 - Fazer Upload dos exames | 3 | 3 | 2 | 2 | 10
-UC-04 - Visualizar marcações nas imagens | 3 | 3 | 2 | 3 | 11
-UC-05 - Visualizar Resultados | 3 | 3 | 2 | 1 | 9
+UC-03 - Fazer Upload dos exames | 1 | 3 | 2 | 2 | 10
+UC-04 - Visualizar marcações nas imagens | 1 | 3 | 2 | 3 | 11
+UC-05 - Visualizar Resultados | 1 | 3 | 2 | 1 | 9
 UC-06 - Gerar laudo | 3 | 3 | 3 | 2 | 11  
 ## Cálculo PUCs
 Item | Valor | Unidade
